@@ -121,9 +121,7 @@ It follows the **Bronze → Silver → Gold** pipeline architecture.
 - SQL  
 - Dashboard Visualizations (Snowflake native)
 
-[View project & dashboard](https://app.snowflake.com/eu-central-2.aws/hw10856/#/hotel_bookings_analytics-dUMgGDcvc)
-
-![Dashboard Screenshot](img/dashbordHotelBooking.PNG)
+[View project](https://github.com/alsinanihajar/hotel-booking-analytics)
 
 ---
 
