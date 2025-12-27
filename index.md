@@ -99,6 +99,34 @@ The goal is to apply SQL-based data manipulation and analytical techniques to id
 
 ---
 
+
+#### 4. Hotel Booking Data Engineering Project
+**Description**  
+An **end-to-end Snowflake-native data engineering project** for hotel booking analytics.  
+This project transforms raw booking data into clean, analytics-ready datasets and visualizes insights through dashboards.  
+It follows the **Bronze → Silver → Gold** pipeline architecture.
+
+**Project Highlights**
+- Clean and standardize hotel booking data  
+- Analyze **monthly revenue** and **bookings**  
+- Identify **top revenue-generating cities**  
+- Visualize KPIs: Total Revenue, Total Bookings, Total Guests, Average Booking Value  
+- Fully Snowflake-native pipeline including data transformation and dashboard creation
+
+**Dataset**
+- Hotel booking records (Booking ID, Hotel ID, City, Customer info, Room type, Total amount, Booking status, etc.)
+
+**Tools & Technologies**
+- Snowflake  
+- SQL  
+- Dashboard Visualizations (Snowflake native)
+
+[View project & dashboard](https://app.snowflake.com/eu-central-2.aws/hw10856/#/hotel_bookings_analytics-dUMgGDcvc)
+
+![Dashboard Screenshot](img/dashbordHotelBooking.PNG)
+
+---
+
 ### Contact
 
  Email:alsinanihajer@gmail.com
