@@ -1,4 +1,3 @@
-
 ---
 layout: default
 ---
@@ -9,10 +8,14 @@ header img {
   width: 180px;
   height: 180px;
   object-fit: cover;
-  object-position: center;
 }
 </style>
 
+# Data Analyst
+
+I work with data.
+
+My focus is on **data engineering and analytics** — taking raw, messy data and turning it into clean, structured datasets that can actually be used for analysis and dashboards.
 # Data Analyst
 
 I work with data.
