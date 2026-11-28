@@ -16,11 +16,6 @@ header img {
 I work with data.
 
 My focus is on **data engineering and analytics** — taking raw, messy data and turning it into clean, structured datasets that can actually be used for analysis and dashboards.
-# Data Analyst
-
-I work with data.
-
-My focus is on **data engineering and analytics** — taking raw, messy data and turning it into clean, structured datasets that can actually be used for analysis and dashboards.
 
 This portfolio documents how I work with data end-to-end:
 
