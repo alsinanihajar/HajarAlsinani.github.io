@@ -1,3 +1,4 @@
+
 ---
 layout: default
 ---
@@ -8,6 +9,7 @@ header img {
   width: 180px;
   height: 180px;
   object-fit: cover;
+  object-position: center;
 }
 </style>
 
@@ -17,7 +19,7 @@ I work with data.
 
 My focus is on **data engineering and analytics** — taking raw, messy data and turning it into clean, structured datasets that can actually be used for analysis and dashboards.
 
-This portfolio documents how I work with data end-to-end:
+This portfolio documents how I work with data end-to-end.
 
 Most of the projects here are based on real, imperfect datasets.
 
@@ -30,6 +32,8 @@ The goal is not just insights, but **reliable data**.
 - Data pipelines built in Python and SQL
 - Practical data cleaning and transformation work
 - Analytics-ready datasets
+
+---
 
 ### Projects
 
@@ -153,4 +157,3 @@ It follows the **Bronze → Silver → Gold** pipeline architecture.
 ### Contact
 
 Email: [alsinanihajer@gmail.com](mailto:alsinanihajer@gmail.com)
-
