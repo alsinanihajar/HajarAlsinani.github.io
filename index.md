@@ -1,7 +1,4 @@
----
-layout: default
-title: 
----
+
 
 <style>
 header img {
