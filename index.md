@@ -2,6 +2,20 @@
 layout: default
 ---
 
+<style>
+header img {
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+}
+</style>
+
+# Data Analyst
+
+I work with data.
+
  
 # Data Analyst
 
